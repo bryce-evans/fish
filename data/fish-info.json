@@ -1,0 +1,1175 @@
+{
+  "fish_species": [
+    {
+      "species": "Brook Trout",
+      "category": "Trout",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "April 5 (8 a.m.) through September 1; Extended season in stocked trout waters: January 1 through February 16 and September 2 through December 31",
+          "minimum_size": "7 inches",
+          "maximum_size": null,
+          "daily_limit": "5 (combined trout species) in streams, lakes and ponds; 3 (combined species) in extended season",
+          "special_notes": "Trout permit required"
+        },
+        "lake_erie": {
+          "season": "12:01 a.m. day after Labor Day through opening day of regular season; 8 a.m. opening day through Labor Day",
+          "minimum_size": "7 inches",
+          "maximum_size": null,
+          "daily_limit": "3 (combined species) after Labor Day; 5 (combined species) opening day through Labor Day",
+          "special_notes": null
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Brown Trout",
+      "category": "Trout",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "April 5 (8 a.m.) through September 1; Extended season in stocked trout waters: January 1 through February 16 and September 2 through December 31",
+          "minimum_size": "7 inches",
+          "maximum_size": null,
+          "daily_limit": "5 (combined trout species) in streams, lakes and ponds; 3 (combined species) in extended season",
+          "special_notes": "Trout permit required"
+        },
+        "lake_erie": {
+          "season": "12:01 a.m. day after Labor Day through opening day of regular season; 8 a.m. opening day through Labor Day",
+          "minimum_size": "7 inches",
+          "maximum_size": null,
+          "daily_limit": "3 (combined species) after Labor Day; 5 (combined species) opening day through Labor Day",
+          "special_notes": null
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Rainbow Trout",
+      "category": "Trout",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "April 5 (8 a.m.) through September 1; Extended season in stocked trout waters: January 1 through February 16 and September 2 through December 31",
+          "minimum_size": "7 inches",
+          "maximum_size": null,
+          "daily_limit": "5 (combined trout species) in streams, lakes and ponds; 3 (combined species) in extended season",
+          "special_notes": "Trout permit required"
+        },
+        "lake_erie": {
+          "season": "8 a.m. opening day through 12:01 a.m. Friday before opening day following year",
+          "minimum_size": "15 inches",
+          "maximum_size": null,
+          "daily_limit": "3 (combined with salmon) after Labor Day; 5 (combined with salmon) opening day through Labor Day",
+          "special_notes": null
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Lake Trout",
+      "category": "Trout",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "April 5 (8 a.m.) through September 1; Extended season in stocked trout waters: January 1 through February 16 and September 2 through December 31",
+          "minimum_size": "7 inches",
+          "maximum_size": null,
+          "daily_limit": "5 (combined trout species) in streams, lakes and ponds; 3 (combined species) in extended season",
+          "special_notes": "Trout permit required"
+        },
+        "lake_erie": {
+          "season": "8 a.m. opening day through 12:01 a.m. Friday before opening day following year",
+          "minimum_size": "15 inches",
+          "maximum_size": null,
+          "daily_limit": "2 after Labor Day; 5 opening day through Labor Day",
+          "special_notes": null
+        }
+      },
+      "advisories": [
+        {
+          "waterbody": "Lake Erie Open Waters",
+          "restriction": "Lake Trout over 30 inches - Do Not Eat",
+          "contaminant": "PCB"
+        }
+      ]
+    },
+    {
+      "species": "Salmon (Chinook, Coho, Pink)",
+      "category": "Salmon",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "April 5 (8 a.m.) through September 1; Extended season in stocked trout waters: January 1 through February 16 and September 2 through December 31",
+          "minimum_size": "7 inches",
+          "maximum_size": null,
+          "daily_limit": "5 (combined trout species) in streams, lakes and ponds; 3 (combined species) in extended season",
+          "special_notes": "Trout permit required"
+        },
+        "lake_erie": {
+          "season": "8 a.m. opening day through 12:01 a.m. Friday before opening day following year",
+          "minimum_size": "15 inches",
+          "maximum_size": null,
+          "daily_limit": "3 (combined with rainbow trout) after Labor Day; 5 (combined with rainbow trout) opening day through Labor Day",
+          "special_notes": null
+        }
+      },
+      "advisories": [
+        {
+          "waterbody": "Lake Erie Open Waters",
+          "restriction": "Salmon - 1 meal/month",
+          "contaminant": "PCB"
+        }
+      ]
+    },
+    {
+      "species": "Largemouth Bass",
+      "category": "Bass",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Year-round with seasonal restrictions",
+          "minimum_size": "15 inches (Jan 1-Apr 11, Oct 1-Dec 31); NO HARVEST (Apr 12-Jun 13); 12 inches (Jun 14-Sep 30)",
+          "maximum_size": null,
+          "daily_limit": "4 combined species (Jan 1-Apr 11, Oct 1-Dec 31); 0 (Apr 12-Jun 13); 6 combined species (Jun 14-Sep 30)",
+          "special_notes": "NO HARVEST begins at 12:01 a.m. April 12. No tournaments permitted Apr 12-Jun 13. Unlawful to cast repeatedly into visible bass spawning nest"
+        },
+        "lake_erie": {
+          "season": "Jan 1-Apr 11, Jun 14-Dec 31",
+          "minimum_size": "15 inches (Jan 1-Apr 11); NO HARVEST (Apr 12-Jun 13); 20 inches (Jun 14-Sep 30)",
+          "maximum_size": null,
+          "daily_limit": "4 (Jan 1-Apr 11); 0 (Apr 12-Jun 13); 1 (Jun 14-Sep 30)",
+          "special_notes": null
+        },
+        "delaware_river": {
+          "season": "Jan 1-Apr 11, Jun 14-Dec 31",
+          "minimum_size": "12 inches",
+          "maximum_size": null,
+          "daily_limit": "5 (combined with smallmouth)",
+          "special_notes": "NO HARVEST Apr 12-Jun 13"
+        },
+        "pymatuning_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "12 inches",
+          "maximum_size": null,
+          "daily_limit": "5 (combined with smallmouth)",
+          "special_notes": null
+        },
+        "conowingo_reservoir": {
+          "season": "Jan 1-Feb 28, Jun 16-Dec 31",
+          "minimum_size": "12 inches",
+          "maximum_size": null,
+          "daily_limit": "5 (combined with smallmouth)",
+          "special_notes": null
+        }
+      },
+      "advisories": [
+        {
+          "waterbody": "Lake Erie Open Waters",
+          "restriction": "Bass - 1 meal/month",
+          "contaminant": "PCB"
+        },
+        {
+          "waterbody": "Delaware River (Source to Trenton)",
+          "restriction": "Smallmouth Bass - 1 meal/month",
+          "contaminant": "Mercury"
+        }
+      ]
+    },
+    {
+      "species": "Smallmouth Bass",
+      "category": "Bass",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Year-round with seasonal restrictions",
+          "minimum_size": "15 inches (Jan 1-Apr 11, Oct 1-Dec 31); NO HARVEST (Apr 12-Jun 13); 12 inches (Jun 14-Sep 30)",
+          "maximum_size": null,
+          "daily_limit": "4 combined species (Jan 1-Apr 11, Oct 1-Dec 31); 0 (Apr 12-Jun 13); 6 combined species (Jun 14-Sep 30)",
+          "special_notes": "NO HARVEST begins at 12:01 a.m. April 12. No tournaments permitted Apr 12-Jun 13. Unlawful to cast repeatedly into visible bass spawning nest"
+        },
+        "lake_erie": {
+          "season": "Jan 1-Apr 11, Jun 14-Dec 31",
+          "minimum_size": "15 inches (Jan 1-Apr 11); NO HARVEST (Apr 12-Jun 13); 20 inches (Jun 14-Sep 30)",
+          "maximum_size": null,
+          "daily_limit": "4 (Jan 1-Apr 11); 0 (Apr 12-Jun 13); 1 (Jun 14-Sep 30)",
+          "special_notes": null
+        },
+        "delaware_river": {
+          "season": "Jan 1-Apr 11, Jun 14-Dec 31",
+          "minimum_size": "12 inches",
+          "maximum_size": null,
+          "daily_limit": "5 (combined with largemouth)",
+          "special_notes": "NO HARVEST Apr 12-Jun 13"
+        },
+        "pymatuning_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "12 inches",
+          "maximum_size": null,
+          "daily_limit": "5 (combined with largemouth)",
+          "special_notes": null
+        },
+        "conowingo_reservoir": {
+          "season": "Jan 1-Feb 28, Jun 16-Dec 31",
+          "minimum_size": "12 inches",
+          "maximum_size": null,
+          "daily_limit": "5 (combined with largemouth)",
+          "special_notes": null
+        }
+      },
+      "advisories": [
+        {
+          "waterbody": "Lake Erie Open Waters",
+          "restriction": "Bass - 1 meal/month",
+          "contaminant": "PCB"
+        },
+        {
+          "waterbody": "Delaware River (Source to Trenton)",
+          "restriction": "Smallmouth Bass - 1 meal/month",
+          "contaminant": "Mercury"
+        },
+        {
+          "waterbody": "Presque Isle Bay",
+          "restriction": "Smallmouth Bass - 1 meal/month",
+          "contaminant": "PCB"
+        },
+        {
+          "waterbody": "Beaver River",
+          "restriction": "Smallmouth Bass - 1 meal/month",
+          "contaminant": "PCB"
+        }
+      ]
+    },
+    {
+      "species": "Spotted Bass",
+      "category": "Bass",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Year-round with seasonal restrictions",
+          "minimum_size": "15 inches (Jan 1-Apr 11, Oct 1-Dec 31); NO HARVEST (Apr 12-Jun 13); 12 inches (Jun 14-Sep 30)",
+          "maximum_size": null,
+          "daily_limit": "4 combined species (Jan 1-Apr 11, Oct 1-Dec 31); 0 (Apr 12-Jun 13); 6 combined species (Jun 14-Sep 30)",
+          "special_notes": "NO HARVEST begins at 12:01 a.m. April 12. No tournaments permitted Apr 12-Jun 13"
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Muskellunge",
+      "category": "Pike Family",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round",
+          "minimum_size": "40 inches",
+          "maximum_size": null,
+          "daily_limit": "1 (combined with tiger muskie)",
+          "special_notes": "Brood Stock Lakes: No harvest Apr 1-May 31"
+        },
+        "lake_erie": {
+          "season": "Open year-round",
+          "minimum_size": "40 inches",
+          "maximum_size": null,
+          "daily_limit": "1",
+          "special_notes": null
+        },
+        "delaware_river": {
+          "season": "Open year-round",
+          "minimum_size": "40 inches",
+          "maximum_size": null,
+          "daily_limit": "1 (combined with tiger muskie)",
+          "special_notes": null
+        },
+        "pymatuning_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "30 inches",
+          "maximum_size": null,
+          "daily_limit": "2 (combined with tiger muskie)",
+          "special_notes": null
+        },
+        "conowingo_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "36 inches",
+          "maximum_size": null,
+          "daily_limit": "1",
+          "special_notes": null
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Tiger Muskellunge",
+      "category": "Pike Family",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round",
+          "minimum_size": "40 inches",
+          "maximum_size": null,
+          "daily_limit": "1 (combined with muskellunge)",
+          "special_notes": "Brood Stock Lakes: No harvest Apr 1-May 31"
+        },
+        "lake_erie": {
+          "season": "Open year-round",
+          "minimum_size": "40 inches",
+          "maximum_size": null,
+          "daily_limit": "1",
+          "special_notes": null
+        },
+        "delaware_river": {
+          "season": "Open year-round",
+          "minimum_size": "40 inches",
+          "maximum_size": null,
+          "daily_limit": "1 (combined with muskellunge)",
+          "special_notes": null
+        },
+        "pymatuning_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "30 inches",
+          "maximum_size": null,
+          "daily_limit": "2 (combined with muskellunge)",
+          "special_notes": null
+        },
+        "conowingo_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "36 inches",
+          "maximum_size": null,
+          "daily_limit": "1",
+          "special_notes": null
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Northern Pike",
+      "category": "Pike Family",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round",
+          "minimum_size": "24 inches",
+          "maximum_size": null,
+          "daily_limit": "2",
+          "special_notes": "Brood Stock Lakes: No harvest Apr 1-May 31"
+        },
+        "lake_erie": {
+          "season": "Open year-round",
+          "minimum_size": "24 inches",
+          "maximum_size": null,
+          "daily_limit": "2",
+          "special_notes": null
+        },
+        "delaware_river": {
+          "season": "Open year-round",
+          "minimum_size": "24 inches",
+          "maximum_size": null,
+          "daily_limit": "2",
+          "special_notes": null
+        },
+        "conowingo_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "30 inches",
+          "maximum_size": null,
+          "daily_limit": "2",
+          "special_notes": null
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Pickerel (Chain Pickerel)",
+      "category": "Pike Family",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round",
+          "minimum_size": "18 inches",
+          "maximum_size": null,
+          "daily_limit": "4",
+          "special_notes": "Brood Stock Lakes: No harvest Apr 1-May 31"
+        },
+        "delaware_river": {
+          "season": "Open year-round",
+          "minimum_size": "12 inches",
+          "maximum_size": null,
+          "daily_limit": "5",
+          "special_notes": null
+        },
+        "pymatuning_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "15 inches",
+          "maximum_size": null,
+          "daily_limit": "5",
+          "special_notes": null
+        },
+        "conowingo_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "14 inches",
+          "maximum_size": null,
+          "daily_limit": "5",
+          "special_notes": null
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Walleye",
+      "category": "Walleye Family",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "January 1 through March 14 and May 3 through December 31",
+          "minimum_size": "15 inches",
+          "maximum_size": null,
+          "daily_limit": "6",
+          "special_notes": "Closed March 15 through May 2"
+        },
+        "lake_erie": {
+          "season": "January 1 through March 14 and May 3 through December 31",
+          "minimum_size": "15 inches",
+          "maximum_size": null,
+          "daily_limit": "6 (adaptive management - check annually)",
+          "special_notes": null
+        },
+        "delaware_river": {
+          "season": "Between NJ and PA: Open year-round; Between NY and PA: Jan 1-Mar 14, May 3-Dec 31",
+          "minimum_size": "18 inches",
+          "maximum_size": null,
+          "daily_limit": "3",
+          "special_notes": null
+        },
+        "pymatuning_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "15 inches",
+          "maximum_size": null,
+          "daily_limit": "6 (combined with saugeye)",
+          "special_notes": null
+        },
+        "conowingo_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "15 inches",
+          "maximum_size": null,
+          "daily_limit": "5",
+          "special_notes": null
+        }
+      },
+      "advisories": [
+        {
+          "waterbody": "Lake Erie Open Waters",
+          "restriction": "Walleye - 1 meal/month",
+          "contaminant": "PCB"
+        },
+        {
+          "waterbody": "Delaware River (Source to Trenton)",
+          "restriction": "Walleye over 17 inches - 2 meals/month",
+          "contaminant": "Mercury"
+        }
+      ]
+    },
+    {
+      "species": "Sauger",
+      "category": "Walleye Family",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "January 1 through March 14 and May 3 through December 31",
+          "minimum_size": "12 inches",
+          "maximum_size": null,
+          "daily_limit": "6",
+          "special_notes": "Closed March 15 through May 2"
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Saugeye (Walleye/Sauger Hybrid)",
+      "category": "Walleye Family",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "January 1 through March 14 and May 3 through December 31",
+          "minimum_size": "15 inches",
+          "maximum_size": null,
+          "daily_limit": "6",
+          "special_notes": "Closed March 15 through May 2"
+        },
+        "pymatuning_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "15 inches",
+          "maximum_size": null,
+          "daily_limit": "6 (combined with walleye)",
+          "special_notes": null
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "American Shad",
+      "category": "Shad and Herring",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "3",
+          "special_notes": "Lehigh River and Schuylkill River: NO HARVEST (catch and release only); Susquehanna River: CLOSED YEAR-ROUND"
+        },
+        "delaware_river": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "3 (main stem); NO HARVEST in tributaries (catch and release only)",
+          "special_notes": null
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Hickory Shad",
+      "category": "Shad and Herring",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "CLOSED YEAR-ROUND",
+          "minimum_size": "N/A",
+          "maximum_size": null,
+          "daily_limit": "0",
+          "special_notes": "Threatened species"
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "River Herring (Alewife and Blueback Herring)",
+      "category": "Shad and Herring",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "CLOSED YEAR-ROUND in Susquehanna River and tributaries",
+          "minimum_size": "N/A",
+          "maximum_size": null,
+          "daily_limit": "0",
+          "special_notes": "Protected species"
+        },
+        "delaware_river": {
+          "season": "CLOSED YEAR-ROUND",
+          "minimum_size": "N/A",
+          "maximum_size": null,
+          "daily_limit": "0",
+          "special_notes": null
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Gizzard Shad",
+      "category": "Shad and Herring",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "50 (combined species)",
+          "special_notes": "Can be used as baitfish if 8 inches or less"
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Striped Bass",
+      "category": "Bass",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round",
+          "minimum_size": "20 inches",
+          "maximum_size": null,
+          "daily_limit": "2 (combined with hybrids)",
+          "special_notes": null
+        },
+        "delaware_river": {
+          "season": "PA state line to Calhoun Street Bridge: Jan 1-Mar 31, Jun 1-Dec 31 (28-31 inches); Apr 1-May 31 (22-26 inches); Calhoun Street Bridge upstream: Year-round (28-31 inches)",
+          "minimum_size": "Slot limits apply (see special notes)",
+          "maximum_size": "31 inches (slot limit)",
+          "daily_limit": "1",
+          "special_notes": "Unlawful to gaff striped bass when fishing"
+        },
+        "pymatuning_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "14 inches",
+          "maximum_size": null,
+          "daily_limit": "5 (combined with hybrids)",
+          "special_notes": null
+        },
+        "conowingo_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "18 inches",
+          "maximum_size": "Only one may exceed 30 inches",
+          "daily_limit": "2 (combined with hybrids)",
+          "special_notes": null
+        }
+      },
+      "advisories": [
+        {
+          "waterbody": "Delaware Estuary (Trenton to PA/DE border)",
+          "restriction": "Striped Bass over 28 inches - 1 meal/month",
+          "contaminant": "PCB"
+        }
+      ]
+    },
+    {
+      "species": "White Bass",
+      "category": "Bass",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "50 (combined species)",
+          "special_notes": null
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Yellow Perch",
+      "category": "Panfish",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum (9 inches in Panfish Enhancement waters)",
+          "maximum_size": null,
+          "daily_limit": "50 (combined species); 20 in Panfish Enhancement waters",
+          "special_notes": "Panfish Enhancement: 9 inches minimum, 20 daily limit"
+        },
+        "lake_erie": {
+          "season": "Open year-round",
+          "minimum_size": "7 inches (Dec 1-Apr 30); No minimum (May 1-Nov 30)",
+          "maximum_size": null,
+          "daily_limit": "30 (Dec 1-Apr 30); 50 combined species (May 1-Nov 30)",
+          "special_notes": null
+        },
+        "pymatuning_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "No daily limit",
+          "special_notes": null
+        },
+        "conowingo_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "No daily limit",
+          "special_notes": null
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "White Perch",
+      "category": "Panfish",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "50 (combined species)",
+          "special_notes": null
+        },
+        "delaware_estuary": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "No limit specified but consumption advisory: 1 meal/month",
+          "special_notes": "Non-offset circle hooks required when fishing with bait"
+        }
+      },
+      "advisories": [
+        {
+          "waterbody": "Delaware Estuary",
+          "restriction": "White Perch - 1 meal/month",
+          "contaminant": "PCB"
+        },
+        {
+          "waterbody": "Presque Isle Bay",
+          "restriction": "White Perch - 1 meal/month",
+          "contaminant": "PCB"
+        }
+      ]
+    },
+    {
+      "species": "Crappie (Black and White)",
+      "category": "Panfish",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum (9 inches in Panfish Enhancement waters)",
+          "maximum_size": null,
+          "daily_limit": "50 (combined species); 20 in Panfish Enhancement waters",
+          "special_notes": "Panfish Enhancement: 9 inches minimum, 20 daily limit"
+        },
+        "pymatuning_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "9 inches",
+          "maximum_size": null,
+          "daily_limit": "20",
+          "special_notes": null
+        },
+        "conowingo_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "15",
+          "special_notes": null
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Sunfish (Bluegill, Pumpkinseed, etc.)",
+      "category": "Panfish",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum (7 inches in Panfish Enhancement waters)",
+          "maximum_size": null,
+          "daily_limit": "50 (combined species); 20 in Panfish Enhancement waters",
+          "special_notes": "Panfish Enhancement: 7 inches minimum, 20 daily limit"
+        },
+        "pymatuning_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "15 (combined species)",
+          "special_notes": null
+        },
+        "conowingo_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "15 (combined species)",
+          "special_notes": null
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Rock Bass",
+      "category": "Panfish",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "50 (combined species)",
+          "special_notes": null
+        },
+        "pymatuning_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "15 (combined species)",
+          "special_notes": null
+        },
+        "conowingo_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "15 (combined species)",
+          "special_notes": null
+        }
+      },
+      "advisories": [
+        {
+          "waterbody": "Delaware River (Source to Trenton)",
+          "restriction": "Rock Bass - 2 meals/month",
+          "contaminant": "Mercury"
+        }
+      ]
+    },
+    {
+      "species": "Channel Catfish",
+      "category": "Catfish",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "50 (combined species)",
+          "special_notes": null
+        },
+        "pymatuning_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "5",
+          "special_notes": null
+        },
+        "conowingo_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "5",
+          "special_notes": null
+        }
+      },
+      "advisories": [
+        {
+          "waterbody": "Delaware Estuary",
+          "restriction": "Channel Catfish - 1 meal/month",
+          "contaminant": "PCB"
+        },
+        {
+          "waterbody": "Beaver River",
+          "restriction": "Channel Catfish - 1 meal/month",
+          "contaminant": "PCB"
+        },
+        {
+          "waterbody": "Ohio River",
+          "restriction": "Channel Catfish over 18 inches - Do Not Eat",
+          "contaminant": "PCB"
+        }
+      ]
+    },
+    {
+      "species": "Flathead Catfish",
+      "category": "Catfish",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "50 (combined species)",
+          "special_notes": null
+        }
+      },
+      "advisories": [
+        {
+          "waterbody": "Delaware Estuary",
+          "restriction": "Flathead Catfish - 1 meal/month",
+          "contaminant": "PCB"
+        }
+      ]
+    },
+    {
+      "species": "Brown Bullhead",
+      "category": "Catfish",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "50 (combined species)",
+          "special_notes": null
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "American Eel",
+      "category": "Other Gamefish",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round",
+          "minimum_size": "9 inches",
+          "maximum_size": null,
+          "daily_limit": "25",
+          "special_notes": null
+        },
+        "lake_erie": {
+          "season": "Open year-round",
+          "minimum_size": "9 inches",
+          "maximum_size": null,
+          "daily_limit": "25",
+          "special_notes": null
+        },
+        "delaware_river": {
+          "season": "Open year-round",
+          "minimum_size": "9 inches",
+          "maximum_size": null,
+          "daily_limit": "25",
+          "special_notes": null
+        },
+        "pymatuning_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "9 inches",
+          "maximum_size": null,
+          "daily_limit": "25",
+          "special_notes": null
+        },
+        "conowingo_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "9 inches",
+          "maximum_size": null,
+          "daily_limit": "25",
+          "special_notes": null
+        }
+      },
+      "advisories": [
+        {
+          "waterbody": "Delaware Estuary",
+          "restriction": "American Eel - Do Not Eat",
+          "contaminant": "PCB"
+        },
+        {
+          "waterbody": "Schuylkill River (Black Rock Dam to Fairmount Dam)",
+          "restriction": "American Eel - Do Not Eat",
+          "contaminant": "PCB"
+        }
+      ]
+    },
+    {
+      "species": "Carp (Common Carp)",
+      "category": "Carp",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "50 (combined species)",
+          "special_notes": "May be taken by bow and arrow or spear"
+        },
+        "pymatuning_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "15",
+          "special_notes": null
+        },
+        "conowingo_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "15",
+          "special_notes": null
+        }
+      },
+      "advisories": [
+        {
+          "waterbody": "Delaware Estuary",
+          "restriction": "Carp - 6 meals/year",
+          "contaminant": "PCB"
+        },
+        {
+          "waterbody": "Schuylkill River (Black Rock Dam to Fairmount Dam)",
+          "restriction": "Carp - Do Not Eat",
+          "contaminant": "PCB"
+        },
+        {
+          "waterbody": "Beaver River",
+          "restriction": "Carp - Do Not Eat",
+          "contaminant": "PCB"
+        },
+        {
+          "waterbody": "Lake Erie Open Waters",
+          "restriction": "Carp over 20 inches - Do Not Eat",
+          "contaminant": "PCB"
+        }
+      ]
+    },
+    {
+      "species": "Suckers",
+      "category": "Other Gamefish",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "50 (combined species)",
+          "special_notes": "May be taken by bow and arrow or spear"
+        },
+        "pymatuning_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "30",
+          "special_notes": null
+        },
+        "conowingo_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "30",
+          "special_notes": null
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Bowfin",
+      "category": "Other Gamefish",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "50 (combined species)",
+          "special_notes": null
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Burbot",
+      "category": "Other Gamefish",
+      "regulations_by_waterway": {
+        "lake_erie": {
+          "season": "Open year-round (hook and line); Jun 1-Sep 30 (scuba divers at 60+ feet)",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "5",
+          "special_notes": "Special regulations for scuba diving harvest"
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Freshwater Drum",
+      "category": "Other Gamefish",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "50 (combined species)",
+          "special_notes": null
+        }
+      },
+      "advisories": [
+        {
+          "waterbody": "Presque Isle Bay",
+          "restriction": "Freshwater Drum - 1 meal/month",
+          "contaminant": "PCB"
+        }
+      ]
+    },
+    {
+      "species": "Smelt",
+      "category": "Forage Fish",
+      "regulations_by_waterway": {
+        "lake_erie": {
+          "season": "Open year-round (when taken by hook and line)",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "No daily limit",
+          "special_notes": null
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Baitfish/Fishbait",
+      "category": "Forage Fish",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round (except stocked trout waters closed Feb 17 to opening day)",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "50 (combined species)",
+          "possession_limit": "50 (combined species)",
+          "special_notes": "Includes minnows, suckers, chubs, fallfish, darters, killifishes, stonecats, gizzard shad 8 inches or less"
+        },
+        "lake_erie": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "50 (combined species)",
+          "special_notes": null
+        },
+        "delaware_river": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "50 (combined species)",
+          "special_notes": null
+        },
+        "pymatuning_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "35",
+          "special_notes": null
+        },
+        "conowingo_reservoir": {
+          "season": "Open year-round",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "35",
+          "special_notes": null
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Crayfish",
+      "category": "Fishbait",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "Open year-round (except stocked trout waters closed Feb 17 to opening day)",
+          "minimum_size": "No minimum",
+          "maximum_size": null,
+          "daily_limit": "50 (combined species)",
+          "possession_limit": "50 (combined species)",
+          "special_notes": "Head must be immediately removed behind eyes upon capture unless used as bait in water from which taken"
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Paddlefish",
+      "category": "Threatened/Endangered",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "CLOSED YEAR-ROUND",
+          "minimum_size": "N/A",
+          "maximum_size": null,
+          "daily_limit": "0",
+          "special_notes": "Threatened species"
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Spotted Gar",
+      "category": "Threatened/Endangered",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "CLOSED YEAR-ROUND",
+          "minimum_size": "N/A",
+          "maximum_size": null,
+          "daily_limit": "0",
+          "special_notes": "Threatened species"
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Sturgeon",
+      "category": "Threatened/Endangered",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "CLOSED YEAR-ROUND",
+          "minimum_size": "N/A",
+          "maximum_size": null,
+          "daily_limit": "0",
+          "special_notes": "Threatened species"
+        }
+      },
+      "advisories": []
+    },
+    {
+      "species": "Snakehead (all species)",
+      "category": "Invasive/Prohibited",
+      "regulations_by_waterway": {
+        "commonwealth_inland_waters": {
+          "season": "N/A - Prohibited species",
+          "minimum_size": "N/A",
+          "maximum_size": null,
+          "daily_limit": "N/A",
+          "special_notes": "Unlawful to possess, introduce, import, transport, sell, purchase, offer for sale or barter. May be taken by bow and arrow or spear if encountered"
+        }
+      },
+      "advisories": []
+    }
+  ],
+  "metadata": {
+    "source": "2025 Pennsylvania Fishing Summary",
+    "authority": "Pennsylvania Fish and Boat Commission",
+    "year": 2025,
+    "notes": [
+      "All fish consumption advisories are based on contaminant levels (PCB, Mercury, PFOS)",
+      "Statewide advisory: Eat no more than one meal (1/2 pound) per week of sport fish",
+      "Special regulation areas may have different rules - consult full regulations",
+      "Trout permit required for trout fishing",
+      "Lake Erie permit required for Lake Erie and tributaries",
+      "Big Bass Program applies to designated waters with 15-inch minimum year-round",
+      "Brood Stock Lakes have special restrictions April 1-May 31",
+      "Panfish Enhancement waters have specific size limits",
+      "Boundary waters have reciprocal agreements with adjacent states"
+    ]
+  }
+}

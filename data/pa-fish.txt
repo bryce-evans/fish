@@ -1,0 +1,93 @@
+PENNSYLVANIA FISH SPECIES
+=========================
+
+TROUT SPECIES:
+- Brook Trout
+- Brown Trout
+- Rainbow Trout
+- Lake Trout
+
+SALMON SPECIES:
+- Chinook Salmon
+- Coho Salmon
+- Pink Salmon
+
+BASS SPECIES:
+- Largemouth Bass
+- Smallmouth Bass
+- Spotted Bass
+- White Bass
+- Striped Bass
+- Striped Bass/White Bass Hybrids
+
+PIKE FAMILY:
+- Muskellunge
+- Tiger Muskellunge
+- Northern Pike
+- Pickerel (Chain Pickerel)
+
+WALLEYE FAMILY:
+- Walleye
+- Sauger
+- Saugeye (Walleye/Sauger Hybrid)
+
+PANFISH:
+- Bluegill
+- Pumpkinseed
+- Sunfish (various species)
+- Rock Bass
+- Yellow Perch
+- White Perch
+- Black Crappie
+- White Crappie
+
+CATFISH:
+- Channel Catfish
+- Flathead Catfish
+- Brown Bullhead
+
+SHAD AND HERRING:
+- American Shad
+- Hickory Shad
+- Gizzard Shad
+- River Herring (Alewife)
+- River Herring (Blueback Herring)
+
+SUCKERS:
+- Redhorse Sucker
+- Various Sucker Species
+
+CARP:
+- Common Carp
+- Bighead Carp (prohibited/invasive)
+- Silver Carp (prohibited/invasive)
+- Black Carp (prohibited/invasive)
+- Grass Carp (Triploid only, permit required)
+
+OTHER GAMEFISH:
+- American Eel
+- Bowfin
+- Burbot
+- Freshwater Drum
+
+FORAGE FISH:
+- Smelt
+- Emerald Shiner
+- Bluntnose Minnow
+- Fallfish
+- Darters (various species)
+- Killifishes (various species)
+- Stonecats
+- Lampreys
+
+INVASIVE/PROHIBITED:
+- Snakehead (all species)
+- Round Goby
+- Tubenose Goby
+- European Rudd
+- Ruffe
+
+THREATENED/ENDANGERED:
+- Paddlefish
+- Spotted Gar
+- Sturgeon

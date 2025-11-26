@@ -1,0 +1,163 @@
+{
+  "lat": 41.339205,
+  "lon": -75.038762,
+  "zoom_used": 14,
+  "raw_response": {
+    "place_id": 332173577,
+    "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 158565755,
+    "lat": "41.3267583",
+    "lon": "-75.0365612",
+    "class": "place",
+    "type": "hamlet",
+    "place_rank": 20,
+    "importance": 0.1333689654383154,
+    "addresstype": "hamlet",
+    "name": "Hemlock Farms",
+    "display_name": "Hemlock Farms, Blooming Grove Township, Pike County, Pennsylvania, 18425, United States of America",
+    "address": {
+      "hamlet": "Hemlock Farms",
+      "city": "Blooming Grove Township",
+      "county": "Pike County",
+      "state": "Pennsylvania",
+      "ISO3166-2-lvl4": "US-PA",
+      "postcode": "18425",
+      "country": "United States of America",
+      "country_code": "us"
+    },
+    "extratags": {
+      "ele": "413"
+    },
+    "namedetails": {
+      "name": "Hemlock Farms"
+    },
+    "boundingbox": [
+      "41.3067583",
+      "41.3467583",
+      "-75.0565612",
+      "-75.0165612"
+    ]
+  },
+  "all_results": [
+    {
+      "zoom": 14,
+      "data": {
+        "place_id": 332173577,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 158565755,
+        "lat": "41.3267583",
+        "lon": "-75.0365612",
+        "class": "place",
+        "type": "hamlet",
+        "place_rank": 20,
+        "importance": 0.1333689654383154,
+        "addresstype": "hamlet",
+        "name": "Hemlock Farms",
+        "display_name": "Hemlock Farms, Blooming Grove Township, Pike County, Pennsylvania, 18425, United States of America",
+        "address": {
+          "hamlet": "Hemlock Farms",
+          "city": "Blooming Grove Township",
+          "county": "Pike County",
+          "state": "Pennsylvania",
+          "ISO3166-2-lvl4": "US-PA",
+          "postcode": "18425",
+          "country": "United States of America",
+          "country_code": "us"
+        },
+        "extratags": {
+          "ele": "413"
+        },
+        "namedetails": {
+          "name": "Hemlock Farms"
+        },
+        "boundingbox": [
+          "41.3067583",
+          "41.3467583",
+          "-75.0565612",
+          "-75.0165612"
+        ]
+      }
+    },
+    {
+      "zoom": 16,
+      "data": {
+        "place_id": 329805013,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 12017654,
+        "lat": "41.3387783",
+        "lon": "-75.0405211",
+        "class": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05336833524071104,
+        "addresstype": "road",
+        "name": "Dogwood Court",
+        "display_name": "Dogwood Court, Blooming Grove Township, Pike County, Pennsylvania, 18425, United States of America",
+        "address": {
+          "road": "Dogwood Court",
+          "city": "Blooming Grove Township",
+          "county": "Pike County",
+          "state": "Pennsylvania",
+          "ISO3166-2-lvl4": "US-PA",
+          "postcode": "18425",
+          "country": "United States of America",
+          "country_code": "us"
+        },
+        "extratags": {
+          "access": "private"
+        },
+        "namedetails": {
+          "name": "Dogwood Court"
+        },
+        "boundingbox": [
+          "41.3352629",
+          "41.3393195",
+          "-75.0421495",
+          "-75.0404700"
+        ]
+      }
+    },
+    {
+      "zoom": 18,
+      "data": {
+        "place_id": 329742511,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 7831170525,
+        "lat": "41.3402536",
+        "lon": "-75.0394597",
+        "class": "leisure",
+        "type": "slipway",
+        "place_rank": 30,
+        "importance": 3.500190737769158e-05,
+        "addresstype": "leisure",
+        "name": "",
+        "display_name": "Blackbirch Court, Blooming Grove Township, Pike County, Pennsylvania, 18428, United States of America",
+        "address": {
+          "road": "Blackbirch Court",
+          "city": "Blooming Grove Township",
+          "county": "Pike County",
+          "state": "Pennsylvania",
+          "ISO3166-2-lvl4": "US-PA",
+          "postcode": "18428",
+          "country": "United States of America",
+          "country_code": "us"
+        },
+        "extratags": null,
+        "namedetails": null,
+        "boundingbox": [
+          "41.3402036",
+          "41.3403036",
+          "-75.0395097",
+          "-75.0394097"
+        ]
+      }
+    }
+  ],
+  "waterbody_name": "Hemlock Farms",
+  "waterbody_type": "hamlet",
+  "display_name": "Hemlock Farms, Blooming Grove Township, Pike County, Pennsylvania, 18425, United States of America"
+}
