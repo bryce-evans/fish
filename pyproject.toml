@@ -2,8 +2,9 @@
 name = "fish-regulations"
 version = "0.1.0"
 description = "Pennsylvania fishing regulations lookup tools"
-requires-python = ">=3.8"
+requires-python = ">=3.13"
 dependencies = [
+    "mcp[cli]>=1.22.0",
     "requests>=2.31.0",
 ]
 
