@@ -159,8 +159,22 @@ This project uses data from:
 - OpenStreetMap (ODbL license)
 
 
-## Future work
+## TODOs
 
-* What to fish for near me
-* What fish live in a waterway
-* what fish are in PA?
+* Write validation set/test cases to verify questions and answers
+  - consumption warnings 
+  - creel limit
+  - seasons to keep
+  - seasons to catch
+  - what fish are in this body of water
+  - what fish are near me
+  - citations (what page, with link)
+
+* Make front-end chat bot
+  - add suggested replies to bot (where can I fish today? how many <fish> can I keep during the current season?)
+
+* Experimentation with tools to make MCP more efficient
+  - full text is ineffient, we can use it as baseline
+  - run a search tool to feed in A lines after and B lines before
+  - index the data into a data structure and return the object
+  - chunk the full pdf document text and add embeddings to it, then search question embedded vs chunks in DB
