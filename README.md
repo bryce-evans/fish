@@ -141,6 +141,24 @@ The data is structured to be easily searchable by:
 - **Regulations**: Pennsylvania Fish & Boat Commission 2025 Fishing Summary
 - **Water Bodies**: OpenStreetMap via Nominatim and Overpass APIs
 
+## Example MCPs
+For Claude Desktop, add the following to your claude_desktop_config.json:
+```
+{
+    "mcpServers": {
+      "fish-regulations": {
+        "command": "<FULL PATH TO UV>",
+        "args": [
+          "--directory",
+          "<FULL PATH TO REPO>/mcps",
+          "run",
+          "regulations-resources.py"
+        ]
+    }
+  }
+}
+```
+
 ## Dependencies
 
 Dependencies are managed in `pyproject.toml`:
